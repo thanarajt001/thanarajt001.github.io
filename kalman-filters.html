@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kalman filters, made easy · T Thanaraj</title>
+  <meta name="description" content="What a Kalman filter does, with a filter you can play with and the maths at the end.">
+  <meta name="theme-color" content="#ffffff">
+  <meta property="og:title" content="Kalman filters, made easy · T Thanaraj">
+  <meta property="og:description" content="What a Kalman filter does, with a filter you can play with and the maths at the end.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/gabarito.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="js/kalman.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="site-name" href="index.html">T Thanaraj</a>
+      <nav aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="work.html">Work</a>
+        <a href="learn.html" aria-current="page">Learn</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="lesson-top">
+      <div class="wrap split">
+        <div class="split-small">
+          <a class="more" href="learn.html">Back to Learn</a>
+          <h1>Kalman filters, made easy</h1>
+          <p class="lesson-lead">A robot is rolling down a corridor. You have a rough idea of where it should be, and a sensor that is never quite right. Where is it really?</p>
+        </div>
+        <div class="picture video split-big" data-todo>[YOUR INTRO VIDEO, ABOUT TWO MINUTES]</div>
+      </div>
+    </section>
+
+    <section class="demo-guess">
+      <div class="wrap split top">
+        <div class="demo-words">
+          <h2>Two unsure guesses make one better guess</h2>
+          <p>Your prediction says the robot is at 4.0 m. The sensor says 6.2 m. A wide hill means “I’m not very sure”. A narrow hill means “I’m confident”.</p>
+          <p>The filter lands between them, closer to whichever one is more confident. The new hill is always narrower than both.</p>
+          <label>How unsure the prediction is
+            <input id="sp" type="range" min="0.6" max="2" step="0.05" value="1.2"></label>
+          <label>How unsure the sensor is
+            <input id="sm" type="range" min="0.6" max="2" step="0.05" value="0.9"></label>
+        </div>
+        <figure class="demo-chart">
+          <svg viewBox="0 0 800 400" role="img" aria-label="Bell curves for the prediction, the sensor and the combined estimate along a ten metre corridor">
+            <path id="bellP" fill="#d4d4d4" fill-opacity="0.75" stroke="#0a0a0a" stroke-width="2.5"/>
+            <path id="bellM" fill="#0a0a0a" fill-opacity="0.22" stroke="#0a0a0a" stroke-width="2.5" stroke-dasharray="7 6"/>
+            <path id="bellE" fill="var(--accent)" fill-opacity="0.85"/>
+            <path d="M40 350H760" stroke="#0a0a0a" stroke-width="4" stroke-linecap="round"/>
+          </svg>
+          <div class="key">
+            <span><i class="swatch prediction"></i>Prediction</span>
+            <span><i class="swatch sensor"></i>Sensor</span>
+            <span><i class="swatch filter"></i>Filter</span>
+          </div>
+          <p class="answer" aria-live="polite">The filter moves <span id="gain">64%</span> of the way to the sensor and says <span id="estimate">5.4 m</span>.</p>
+        </figure>
+      </div>
+    </section>
+
+    <section class="demo-run">
+      <div class="wrap stack">
+        <div>
+          <h2>Now do that again and again</h2>
+          <p>Predict, look, blend, repeat. That loop is the whole filter. The shaded band shows how unsure it is at each moment.</p>
+        </div>
+        <div class="run-scroll" tabindex="0" role="group" aria-label="Chart, scrolls sideways on small screens">
+          <svg viewBox="0 0 1200 440" role="img" aria-label="Robot position over time with noisy sensor dots, the true path and the filter estimate with its uncertainty band">
+            <path id="runBand" fill="var(--accent)" fill-opacity="0.22"/>
+            <path id="runDots" fill="#0a0a0a" fill-opacity="0.5"/>
+            <path id="runTrue" fill="none" stroke="#0a0a0a" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round"/>
+            <path id="runEst" fill="none" stroke="var(--accent)" stroke-width="5" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div class="key">
+          <span>Dots: sensor</span><span>Dotted line: where the robot really is</span><span>Solid line and band: the filter</span>
+        </div>
+        <div class="controls">
+          <label>Sensor noise
+            <input id="rn" type="range" min="0.2" max="2" step="0.05" value="0.8"></label>
+          <label>How jumpy the filter thinks the robot is
+            <input id="qn" type="range" min="-2" max="2" step="0.05" value="0"></label>
+          <button id="cover" class="button" type="button" aria-pressed="false">Cover the sensor for a while</button>
+        </div>
+        <div class="results">
+          <div><div class="big-number" id="errSensor"></div>typical sensor error</div>
+          <div><div class="big-number accent" id="errFilter"></div>typical filter error</div>
+          <div class="try"><strong>Try this.</strong> Cover the sensor for a while and watch the band swell, because the filter knows it is guessing. Then slide “jumpy” all the way down: the filter gets stubborn and drifts off the real path.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="maths">
+      <div class="wrap stack">
+        <h2>The same thing, in maths</h2>
+        <div class="maths-grid">
+          <div><h3>Predict</h3><p class="formula"><i>x</i>⁻ = <i>F x</i><br><i>P</i>⁻ = <i>F P F</i>ᵀ + <i>Q</i></p><p>Roll the robot forward, and become a little less sure.</p></div>
+          <div><h3>Decide who to trust</h3><p class="formula"><i>K</i> = <i>P</i>⁻<i>H</i>ᵀ (<i>H P</i>⁻<i>H</i>ᵀ + <i>R</i>)⁻¹</p><p><i>K</i> is the “how far to move” number from the first demo.</p></div>
+          <div><h3>Blend</h3><p class="formula"><i>x</i> = <i>x</i>⁻ + <i>K</i> (<i>z</i> − <i>H x</i>⁻)<br><i>P</i> = (<i>I</i> − <i>K H</i>) <i>P</i>⁻</p><p>Step towards the sensor reading, and become more sure.</p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p class="footer-title">Questions? Write to me.</p>
+      <!-- When you have them, turn each one into a link, for example: <a href="https://github.com/yourname">GitHub</a> -->
+      <p class="footer-links">
+        <span data-todo>[YOUR EMAIL]</span>
+        <span data-todo>[SCHOLAR]</span>
+        <span data-todo>[GITHUB]</span>
+        <span data-todo>[YOUTUBE]</span>
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

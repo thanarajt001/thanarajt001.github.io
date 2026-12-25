@@ -94,12 +94,6 @@ nav a:hover, nav a[aria-current] { border-bottom-color: var(--accent); }
 .rows.full { flex: 3 1 480px; min-width: 0; }
 .rows.full li:first-child { border-top: 2px solid var(--ink); }
 .year { flex: 0 0 64px; }
-.projects { display: flex; flex-direction: column; gap: 56px; }
-.project { display: flex; flex-wrap: wrap; align-items: center; gap: 24px 56px; }
-.project-picture { flex: 1.6 1 420px; min-width: 0; }
-.project-words { flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 10px; }
-.project h3 { font-size: 30px; line-height: 1.15; }
-@media (min-width: 900px) { .project.flipped .project-picture { order: 2; } }
 
 /* ---------- Learn ---------- */
 .lessons { padding-top: 72px; padding-bottom: 96px; }
@@ -139,3 +133,25 @@ nav a:hover, nav a[aria-current] { border-bottom-color: var(--accent); }
 .maths-grid > div { display: flex; flex-direction: column; gap: 10px; }
 .maths h3 { font-family: var(--body); font-weight: 700; font-size: 20px; line-height: 1.55; }
 .formula { font-size: 24px; line-height: 1.5; }
+
+/* ---------- About, projects and experience ---------- */
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+.section.papers-section.tight { padding-top: 0; }
+.full-text { flex: 3 1 480px; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 16px; }
+.full-text > p { max-width: 38em; }
+.about > p { font-size: 1.12em; line-height: 1.55; }
+.link-row { display: flex; flex-wrap: wrap; gap: 8px 28px; }
+.ruled .card { padding-top: 20px; border-top: 2px solid var(--ink); }
+.ruled .card h3, .ruled .card .lesson-title { margin-top: 0; }
+.list-top { padding-top: 56px; }
+.project-list li { display: flex; flex-wrap: wrap; gap: 16px 64px; padding: 36px 0; border-top: 1px solid var(--line); scroll-margin-top: 16px; }
+.project-list li:first-child { border-top: 2px solid var(--ink); }
+.project-list h2 { flex: 1 1 300px; font-size: 26px; line-height: 1.2; text-wrap: balance; }
+.project-text { flex: 1.6 1 440px; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
+.project-text p { max-width: 38em; }
+.years { flex: 0 0 130px; color: var(--quiet); }
+.rows h3 { font-size: 21px; }
+.points { margin-top: 8px; padding-left: 20px; list-style: disc; }
+.rows.full .points li { display: list-item; padding: 2px 0; border: 0; }
+.points li::marker { color: var(--accent); }

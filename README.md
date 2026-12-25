@@ -5,8 +5,10 @@ Plain HTML, CSS and JavaScript. Nothing to build: GitHub Pages can serve this fo
 | File | What it is |
 | --- | --- |
 | `index.html` | Homepage with the moving banner |
-| `work.html` | Papers and projects |
-| `learn.html` | List of lessons |
+| `projects.html` | Projects |
+| `papers.html` | Journal articles, conference papers and thesis |
+| `explained.html` | List of lessons |
+| `experience.html` | Work, education, peer review and community |
 | `kalman-filters.html` | The Kalman filter lesson |
 | `404.html` | Shown for a wrong address |
 | `style.css` | Colours, fonts, sizes and layout. The settings are at the top |
@@ -14,10 +16,8 @@ Plain HTML, CSS and JavaScript. Nothing to build: GitHub Pages can serve this fo
 | `js/kalman.js` | The two things to play with in the lesson |
 | `fonts/` | Gabarito and Figtree, both under the SIL Open Font License |
 
-## Fill in the blanks
+## Things to add later
 
-Every blank is in [SQUARE BRACKETS] and marked `data-todo` in the HTML. Search for `data-todo` to find them all. Remove the `data-todo` once a blank is filled in.
+Photos and videos are not in yet. HTML comments in `projects.html`, `explained.html` and `kalman-filters.html` show where they go. Put photos in an `images` folder.
 
-Put photos in an `images` folder.
-
-The email, Scholar, GitHub and YouTube blanks are at the bottom of every page, so change them in all five HTML files.
+The menu and the links at the bottom are repeated on every page, so change them in all seven HTML files.

@@ -6,7 +6,7 @@ Plain HTML, CSS and JavaScript. Nothing to build: GitHub Pages can serve this fo
 | --- | --- |
 | `index.html` | Homepage: moving banner, About me, research interests and news |
 | `publications.html` | Publications, newest first |
-| `teaching.html` | Mentorship and teaching |
+| `mentorship.html` | Mentorship and teaching |
 | `experience.html` | Work, education, peer review and community |
 | `404.html` | Shown for a wrong address |
 | `style.css` | Colours, fonts, sizes and layout. The settings are at the top |

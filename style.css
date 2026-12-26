@@ -176,4 +176,6 @@ html { scroll-behavior: smooth; }
 .news-photo figcaption { margin-top: 6px; font-size: 14px; }
 @media (max-width: 700px) { .years { flex-basis: 100%; } .news-photo { flex: 1 1 100%; margin-top: 10px; } }
 .note + p { margin-top: 6px; }
-@media (max-width: 480px) { .site-header nav { width: 100%; flex-wrap: nowrap; justify-content: space-between; gap: 6px; } .site-header nav a { font-size: min(15px, 3.75vw); padding-left: 0; padding-right: 0; } }
+@media (max-width: 480px) { .site-header nav { width: 100%; flex-wrap: nowrap; justify-content: space-between; gap: 6px; } .site-header nav a { font-size: min(15px, 3.6vw); padding-left: 0; padding-right: 0; } }
+.points.top { margin-top: 0; }
+.points.top li:first-child { padding-top: 0; }

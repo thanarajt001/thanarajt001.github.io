@@ -134,7 +134,7 @@ nav a:hover, nav a[aria-current] { border-bottom-color: var(--accent); }
 .maths h3 { font-family: var(--body); font-weight: 700; font-size: 20px; line-height: 1.55; }
 .formula { font-size: 24px; line-height: 1.5; }
 
-/* ---------- About, projects and experience ---------- */
+/* ---------- About and experience ---------- */
 html { scroll-behavior: smooth; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 .section.papers-section.tight { padding-top: 0; }
@@ -145,11 +145,6 @@ html { scroll-behavior: smooth; }
 .ruled .card { padding-top: 20px; border-top: 2px solid var(--ink); }
 .ruled .card h3, .ruled .card .lesson-title { margin-top: 0; }
 .list-top { padding-top: 56px; }
-.project-list li { display: flex; flex-wrap: wrap; gap: 16px 64px; padding: 36px 0; border-top: 1px solid var(--line); scroll-margin-top: 16px; }
-.project-list li:first-child { border-top: 2px solid var(--ink); }
-.project-list h2 { flex: 1 1 300px; font-size: 26px; line-height: 1.2; text-wrap: balance; }
-.project-text { flex: 1.6 1 440px; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
-.project-text p { max-width: 38em; }
 .years { flex: 0 0 130px; color: var(--quiet); }
 .rows h3 { font-size: 21px; }
 .points { margin-top: 8px; padding-left: 20px; list-style: disc; }
@@ -178,3 +173,5 @@ html { scroll-behavior: smooth; }
 .news-photo img { display: block; width: 100%; height: auto; border-radius: var(--corner); }
 .news-photo figcaption { margin-top: 6px; font-size: 14px; }
 @media (max-width: 700px) { .years { flex-basis: 100%; } .news-photo { flex: 1 1 100%; margin-top: 10px; } }
+.note + p { margin-top: 6px; }
+@media (max-width: 480px) { .site-header nav { width: 100%; flex-wrap: nowrap; justify-content: space-between; gap: 8px; } .site-header nav a { font-size: 15px; padding-left: 0; padding-right: 0; } }

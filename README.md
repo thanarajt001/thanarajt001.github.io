@@ -5,8 +5,7 @@ Plain HTML, CSS and JavaScript. Nothing to build: GitHub Pages can serve this fo
 | File | What it is |
 | --- | --- |
 | `index.html` | Homepage: moving banner, About me, research interests and news |
-| `projects.html` | Projects |
-| `papers.html` | Journal articles, conference papers and thesis |
+| `publications.html` | Publications, newest first |
 | `explained.html` | List of lessons |
 | `experience.html` | Work, education, peer review and community |
 | `kalman-filters.html` | The Kalman filter lesson |
@@ -19,6 +18,6 @@ Plain HTML, CSS and JavaScript. Nothing to build: GitHub Pages can serve this fo
 
 ## Things to add later
 
-Project photos and lesson videos are not in yet. HTML comments in `projects.html`, `explained.html` and `kalman-filters.html` show where they go. Photos live in `images`.
+Lesson videos are not in yet. HTML comments in `explained.html` and `kalman-filters.html` show where they go. Photos live in `images`.
 
-The menu and the links at the bottom are repeated on every page, so change them in all seven HTML files.
+The menu and the links at the bottom are repeated on every page, so change them in all six HTML files.

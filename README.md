@@ -6,18 +6,16 @@ Plain HTML, CSS and JavaScript. Nothing to build: GitHub Pages can serve this fo
 | --- | --- |
 | `index.html` | Homepage: moving banner, About me, research interests and news |
 | `publications.html` | Publications, newest first |
-| `explained.html` | List of lessons |
+| `explained.html` | Under construction |
 | `experience.html` | Work, education, peer review and community |
-| `kalman-filters.html` | The Kalman filter lesson |
 | `404.html` | Shown for a wrong address |
 | `style.css` | Colours, fonts, sizes and layout. The settings are at the top |
 | `js/banner.js` | Draws the banner. `LOOP` sets its speed |
-| `js/kalman.js` | The two things to play with in the lesson |
 | `images/` | Photos for the news |
 | `fonts/` | Gabarito and Figtree, both under the SIL Open Font License |
 
 ## Things to add later
 
-Lesson videos are not in yet. HTML comments in `explained.html` and `kalman-filters.html` show where they go. Photos live in `images`.
+Lessons for the Explained page. A first Kalman filter lesson is in the Git history (`kalman-filters.html`, `js/kalman.js`).
 
-The menu and the links at the bottom are repeated on every page, so change them in all six HTML files.
+The menu and the links at the bottom are repeated on every page, so change them in all five HTML files.

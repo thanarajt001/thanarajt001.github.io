@@ -159,6 +159,8 @@ html { scroll-behavior: smooth; }
 .topics .ink { fill: var(--ink); stroke: none; }
 .topics .paper { fill: #f4f4f4; stroke: none; }
 .topics .tile { fill: #f4f4f4; }
+.topics .on-dark { stroke: #fff; }
+.topics .on-dark rect { fill: #fff; stroke: none; }
 .topics .hot { stroke: var(--accent); }
 .topics .hot-fill { fill: var(--accent); stroke: none; }
 .topics .light { stroke: #fff; stroke-width: 4; }
@@ -174,4 +176,4 @@ html { scroll-behavior: smooth; }
 .news-photo figcaption { margin-top: 6px; font-size: 14px; }
 @media (max-width: 700px) { .years { flex-basis: 100%; } .news-photo { flex: 1 1 100%; margin-top: 10px; } }
 .note + p { margin-top: 6px; }
-@media (max-width: 480px) { .site-header nav { width: 100%; flex-wrap: nowrap; justify-content: space-between; gap: 8px; } .site-header nav a { font-size: 15px; padding-left: 0; padding-right: 0; } }
+@media (max-width: 480px) { .site-header nav { width: 100%; flex-wrap: nowrap; justify-content: space-between; gap: 6px; } .site-header nav a { font-size: min(15px, 3.75vw); padding-left: 0; padding-right: 0; } }

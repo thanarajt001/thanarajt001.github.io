@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>T Thanaraj</title>
-  <meta name="description" content="Papers, projects and lessons by T Thanaraj, all in one place.">
+  <meta name="description" content="About T Thanaraj: flight control, drone safety research, and news.">
   <meta name="theme-color" content="#ffffff">
   <meta property="og:title" content="T Thanaraj">
-  <meta property="og:description" content="Papers, projects and lessons by T Thanaraj, all in one place.">
+  <meta property="og:description" content="About T Thanaraj: flight control, drone safety research, and news.">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preload" href="fonts/gabarito.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
@@ -42,58 +42,90 @@
       <div class="wrap side-by-side">
         <h2>About me</h2>
         <div class="full-text about">
-          <p>I work on aircraft that take off straight up, and on keeping drones safe when something breaks. Most days that means flight control: writing it, testing it in simulation, then watching it fly. My research teaches drones to notice when one of their own motors is failing. On the side, I like taking ideas such as Kalman filters, control and AI, and explaining them the easy way.</p>
+          <p>I work on aircraft that take off straight up, and on keeping drones safe when something breaks. Most days that means flight control: writing it, testing it in simulation, then watching it fly. On the side, I like taking ideas such as Kalman filters, control and AI, and explaining them the easy way.</p>
           <a class="strong" href="experience.html">More about my experience</a>
         </div>
       </div>
     </section>
 
-    <section class="section">
-      <div class="wrap stack">
-        <div class="section-head">
-          <h2>Projects</h2>
-          <a class="more" href="projects.html">All projects</a>
-        </div>
-        <div class="two-up ruled">
-          <article class="card">
-            <h3><a href="projects.html#evtol">An electric aircraft that takes off straight up</a></h3>
-            <p>Flight control and avionics for an electric aircraft designed and built in Singapore.</p>
-            <p class="note">Flight-tested in Singapore and Germany</p>
-          </article>
-          <article class="card">
-            <h3><a href="projects.html#faults">Catching a failing drone motor</a></h3>
-            <p>Software that notices when a motor is failing, and works out which one.</p>
-            <p class="note">PhD research, still going</p>
-          </article>
-        </div>
-        <ul class="rows">
-          <li><span class="row-side">Safety</span><a class="row-main strong" href="projects.html#crash">Where would a falling drone land?</a></li>
-          <li><span class="row-side">Reliability</span><a class="row-main strong" href="projects.html#motors">How many motors can a drone lose?</a></li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="wrap stack">
-        <div class="section-head">
-          <h2>Papers</h2>
-          <a class="more" href="papers.html">All papers</a>
-        </div>
-        <ul class="rows papers">
-          <li><span class="row-side">2026<br>IEEE SMC 2026</span><span class="row-main"><a class="strong" href="https://doi.org/10.1109/smc63593.2026.11788249">PINN-based Kolmogorov-Arnold networks for actuator fault diagnosis in aerial robots</a></span></li>
-          <li><span class="row-side">2025<br>Aerospace Science and Technology</span><span class="row-main"><a class="strong" href="https://doi.org/10.1016/j.ast.2025.110359">Physics-based learning of quadrotor crash area using Kolmogorov-Arnold and physics-informed neural networks</a></span></li>
-          <li><span class="row-side">2023<br>ISA Transactions</span><span class="row-main"><a class="strong" href="https://doi.org/10.1016/j.isatra.2023.02.026">Actuator fault detection and isolation on multi-rotor UAV using extreme learning neuro-fuzzy systems</a></span></li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="section last">
+    <section class="section" id="research">
       <div class="wrap side-by-side">
-        <h2>Explained</h2>
-        <div class="full-text">
-          <p>Lessons on the things I find interesting, explained the way I would to a friend. The first one is on Kalman filters.</p>
-          <a class="button" href="explained.html">See all lessons</a>
-        </div>
+        <h2>Research interests</h2>
+        <ul class="rows full">
+          <li><strong class="interest">Flight control</strong><span class="row-main">For electric aircraft that take off and land vertically</span></li>
+          <li><strong class="interest">Fault diagnosis</strong><span class="row-main">Noticing a failing motor early, and finding which one it is</span></li>
+          <li><strong class="interest">Fault-tolerant control</strong><span class="row-main">Staying in control after something breaks</span></li>
+          <li><strong class="interest">Physics-informed learning</strong><span class="row-main">AI that respects how things really move</span></li>
+          <li><strong class="interest">Drone reliability</strong><span class="row-main">Knowing when it is safe to fly</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section last" id="news">
+      <div class="wrap side-by-side">
+        <h2>News</h2>
+        <!-- To add news, copy one <li>...</li> block below, paste it at the top of the list and change the words -->
+        <ul class="rows full news">
+          <li>
+            <span class="years">Dec 2026</span>
+            <div class="news-words">
+              <h3>CNA documentary on our aircraft</h3>
+              <p>The <i>Breakthroughs</i> episode on how the NTU eVTOL was built and tested aired on 6 December.</p>
+              <p class="link-row"><a class="strong" href="https://www.youtube.com/watch?v=_wZHklMQ4-s">Watch on YouTube</a></p>
+            </div>
+          </li>
+          <li>
+            <span class="years">Dec 2026</span>
+            <div class="news-words">
+              <h3>Looking back on building an aircraft in Singapore</h3>
+              <p>I wrote about the long road from debating what shape it should be to watching it fly, and the people who made it happen.</p>
+              <p class="link-row"><a class="strong" href="https://www.linkedin.com/feed/update/urn:li:activity:7534677677618798592/">Read my post</a></p>
+            </div>
+            <figure class="news-photo"><img src="images/evtol-germany.jpg" alt="Thanaraj standing in front of the white NTU eVTOL aircraft on an airfield" width="891" height="594" loading="lazy"><figcaption class="note">Photo: NTU</figcaption></figure>
+          </li>
+          <li>
+            <span class="years">Oct 2026</span>
+            <div class="news-words">
+              <h3>Paper at IEEE SMC 2026</h3>
+              <p>On finding motor faults in flying robots with physics-informed Kolmogorov-Arnold networks.</p>
+              <p class="link-row"><a class="strong" href="https://doi.org/10.1109/smc63593.2026.11788249">Read the paper</a></p>
+            </div>
+          </li>
+          <li>
+            <span class="years">Aug 2026</span>
+            <div class="news-words">
+              <h3>NTU eVTOL takes flight in Germany</h3>
+              <p>News broke of the flight tests of the first eVTOL aircraft designed and built in Singapore.</p>
+              <p class="link-row"><a class="strong" href="https://www.youtube.com/watch?v=LPijOL4vmhA">Watch NTU’s video</a><a class="strong" href="https://www.youtube.com/watch?v=Zi3ZfgPJ-Bk">The Straits Times video</a></p>
+            </div>
+          </li>
+          <li>
+            <span class="years">Jul 2026</span>
+            <div class="news-words">
+              <h3>IEEE ICHMS 2026 at NTU</h3>
+              <p>Three days of human-machine systems research. I was Publications Co-Chair and part of the organising committee.</p>
+              <p class="link-row"><a class="strong" href="https://www.linkedin.com/feed/update/urn:li:activity:7497947842666246145/">Read my post</a></p>
+            </div>
+            <figure class="news-photo"><img src="images/ichms-2026.jpg" alt="Group photo of the ICHMS 2026 participants in a lecture theatre at NTU" width="750" height="500" loading="lazy"></figure>
+          </li>
+          <li>
+            <span class="years">Feb 2026</span>
+            <div class="news-words">
+              <h3>NTU eVTOL shown at the Singapore Airshow</h3>
+              <p>We showed the aircraft, with its 8 m wingspan, to the public for the first time.</p>
+              <p class="link-row"><a class="strong" href="https://www.youtube.com/watch?v=9227LYn3OUE">Watch NTU’s video</a><a class="strong" href="https://www.linkedin.com/feed/update/urn:li:activity:7426858765263704066/">Read my post</a></p>
+            </div>
+            <figure class="news-photo"><img src="images/airshow-2026.jpg" alt="Thanaraj and two teammates in front of the NTU eVTOL at the Singapore Airshow" width="843" height="562" loading="lazy"></figure>
+          </li>
+          <li>
+            <span class="years">Oct 2025</span>
+            <div class="news-words">
+              <h3>Paper at IEEE SMC 2025</h3>
+              <p>On using the physics of flight to help a drone work out which motor is failing.</p>
+              <p class="link-row"><a class="strong" href="https://doi.org/10.1109/smc58881.2025.11342883">Read the paper</a></p>
+            </div>
+          </li>
+        </ul>
       </div>
     </section>
   </main>

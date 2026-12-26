@@ -6,7 +6,7 @@ Plain HTML, CSS and JavaScript. Nothing to build: GitHub Pages can serve this fo
 | --- | --- |
 | `index.html` | Homepage: moving banner, About me, research interests and news |
 | `publications.html` | Publications, newest first |
-| `explained.html` | Under construction |
+| `teaching.html` | Mentorship and teaching |
 | `experience.html` | Work, education, peer review and community |
 | `404.html` | Shown for a wrong address |
 | `style.css` | Colours, fonts, sizes and layout. The settings are at the top |
@@ -16,6 +16,6 @@ Plain HTML, CSS and JavaScript. Nothing to build: GitHub Pages can serve this fo
 
 ## Things to add later
 
-Lessons for the Explained page. A first Kalman filter lesson is in the Git history (`kalman-filters.html`, `js/kalman.js`).
+A page of lessons, if wanted. A first Kalman filter lesson is in the Git history (`kalman-filters.html`, `js/kalman.js`).
 
 The menu and the links at the bottom are repeated on every page, so change them in all five HTML files.

@@ -189,3 +189,4 @@ html { scroll-behavior: smooth; }
 .timeline h3 { font-size: 21px; }
 .timeline .note { margin-top: 2px; }
 .timeline .points li { padding: 3px 0; }
+.timeline .about { margin-top: 10px; }

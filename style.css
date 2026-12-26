@@ -2,7 +2,6 @@
 :root {
   --accent: #D9541E;        /* burnt orange: buttons, lines and the whole banner */
   --on-accent: #0a0a0a;     /* text on top of the accent colour */
-  --tint: #FBDCCB;          /* light orange behind the portrait */
   --ink: #0a0a0a;           /* letters */
   --paper: #ffffff;         /* page */
   --quiet: #555555;         /* small grey text */
@@ -143,7 +142,8 @@ html { scroll-behavior: smooth; }
 .full-text > p { max-width: 38em; }
 .about-side { flex: 1 1 220px; display: flex; flex-direction: column; gap: 24px; }
 .about-side h2 { flex: none; }
-.portrait { display: block; box-sizing: border-box; width: min(100%, 360px); height: auto; padding: 28px 14px 0; background: var(--tint); border-radius: var(--corner); }
+.portrait { display: block; width: min(100%, 250px); height: auto; border-radius: var(--corner); }
+@media (max-width: 700px) { .about-side { flex-basis: 100%; flex-direction: row; align-items: flex-end; justify-content: space-between; } .portrait { width: 50%; max-width: 250px; } }
 .interests { width: 100%; margin-top: 48px; }
 .interests h2 { margin-bottom: 24px; }
 .about > p { font-size: 1.12em; line-height: 1.55; }

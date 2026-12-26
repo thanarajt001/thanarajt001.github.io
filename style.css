@@ -140,6 +140,12 @@ html { scroll-behavior: smooth; }
 .section.papers-section.tight { padding-top: 0; }
 .full-text { flex: 3 1 480px; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 16px; }
 .full-text > p { max-width: 38em; }
+.about-side { flex: 1 1 220px; display: flex; flex-direction: column; gap: 24px; }
+.about-side h2 { flex: none; }
+.portrait { display: block; width: min(100%, 250px); height: auto; border-radius: var(--corner); }
+@media (max-width: 700px) { .about-side { flex-basis: 100%; flex-direction: row; align-items: flex-end; justify-content: space-between; } .portrait { width: 50%; max-width: 250px; } }
+.interests { width: 100%; margin-top: 48px; }
+.interests h2 { margin-bottom: 24px; }
 .about > p { font-size: 1.12em; line-height: 1.55; }
 .link-row { display: flex; flex-wrap: wrap; gap: 8px 28px; }
 .ruled .card { padding-top: 20px; border-top: 2px solid var(--ink); }

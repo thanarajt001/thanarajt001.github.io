@@ -143,7 +143,7 @@ html { scroll-behavior: smooth; }
 .full-text > p { max-width: 38em; }
 .about-side { flex: 1 1 220px; display: flex; flex-direction: column; gap: 24px; }
 .about-side h2 { flex: none; }
-.portrait { display: block; box-sizing: border-box; width: min(100%, 280px); height: auto; padding: 28px 28px 0; background: var(--tint); border-radius: var(--corner); }
+.portrait { display: block; box-sizing: border-box; width: min(100%, 360px); height: auto; padding: 28px 14px 0; background: var(--tint); border-radius: var(--corner); }
 .interests { width: 100%; margin-top: 48px; }
 .interests h2 { margin-bottom: 24px; }
 .about > p { font-size: 1.12em; line-height: 1.55; }

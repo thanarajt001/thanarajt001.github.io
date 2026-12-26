@@ -163,6 +163,7 @@ html { scroll-behavior: smooth; }
 .topics svg { display: block; width: 100%; height: auto; background: #f4f4f4; border-radius: var(--corner); padding: 12px; fill: none; stroke: var(--ink); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
 .topics .ink { fill: var(--ink); stroke: none; }
 .topics .paper { fill: #f4f4f4; stroke: none; }
+.topics .tile { fill: #f4f4f4; }
 .topics .hot { stroke: var(--accent); }
 .topics .hot-fill { fill: var(--accent); stroke: none; }
 .topics .light { stroke: #fff; stroke-width: 4; }

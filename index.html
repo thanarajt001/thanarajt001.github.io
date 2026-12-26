@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>T Thanaraj</title>
-  <meta name="description" content="Papers, projects and lessons by T Thanaraj, all in one place.">
+  <meta name="description" content="About T Thanaraj: flight control, drone safety research, and news.">
   <meta name="theme-color" content="#ffffff">
   <meta property="og:title" content="T Thanaraj">
-  <meta property="og:description" content="Papers, projects and lessons by T Thanaraj, all in one place.">
+  <meta property="og:description" content="About T Thanaraj: flight control, drone safety research, and news.">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preload" href="fonts/gabarito.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
@@ -18,8 +18,10 @@
     <div class="wrap">
       <nav aria-label="Main">
         <a href="index.html" aria-current="page">Home</a>
-        <a href="work.html">Work</a>
-        <a href="learn.html">Learn</a>
+        <a href="experience.html">Experience</a>
+        <a href="publications.html">Publications</a>
+        <a href="mentorship.html">Mentorship</a>
+        <a href="#contact">Contact</a>
       </nav>
     </div>
   </header>
@@ -36,71 +38,155 @@
       <button id="banner-pause" type="button" hidden>Pause</button>
     </section>
 
-    <section class="section first">
-      <div class="wrap stack">
-        <div class="section-head">
-          <h2>Projects</h2>
-          <a class="more" href="work.html#projects">All projects</a>
+    <section class="section first" id="about">
+      <div class="wrap side-by-side">
+        <h2>About me</h2>
+        <div class="full-text about">
+          <p>I work on aircraft that take off straight up, and on keeping drones safe when something breaks. Most days that means flight control: writing it, testing it in simulation, then watching it fly. On the side, I like taking ideas such as Kalman filters, control and AI, and explaining them the easy way.</p>
+          <a class="strong" href="experience.html">More about my experience</a>
         </div>
-        <div class="two-up">
-          <article class="card">
-            <!-- Swap this box for: <img class="picture wide" src="images/your-photo.jpg" alt="What the photo shows"> -->
-            <div class="picture wide" data-todo>[PHOTO OR CLIP]</div>
-            <h3 data-todo>[PROJECT ONE]</h3>
-            <p data-todo>[WHAT IT DOES, IN ONE SENTENCE]</p>
-            <p class="note" data-todo>[STATUS, SUCH AS “FLIGHT-TESTED”]</p>
-          </article>
-          <article class="card">
-            <!-- Swap this box for: <img class="picture wide" src="images/your-photo.jpg" alt="What the photo shows"> -->
-            <div class="picture wide" data-todo>[PHOTO OR CLIP]</div>
-            <h3 data-todo>[PROJECT TWO]</h3>
-            <p data-todo>[WHAT IT DOES, IN ONE SENTENCE]</p>
-            <p class="note" data-todo>[STATUS, SUCH AS “FLIGHT-TESTED”]</p>
-          </article>
-        </div>
-        <ul class="rows">
-          <li><span class="row-side" data-todo>[TOPIC]</span><strong class="row-main" data-todo>[PROJECT THREE]</strong></li>
-          <li><span class="row-side" data-todo>[TOPIC]</span><strong class="row-main" data-todo>[PROJECT FOUR]</strong></li>
+      </div>
+    </section>
+
+    <section class="section" id="research">
+      <div class="wrap side-by-side">
+        <h2>Research interests</h2>
+        <ul class="full-text topics">
+          <li>
+            <svg viewBox="0 0 160 120" aria-hidden="true"><path class="hot dash" d="M6 108C32 108 44 96 54 82"/><g transform="translate(90 56) scale(1.35) rotate(-14) translate(-90 -52)"><path class="ink" d="M50 60c12-2 18-14 40-14 20 0 34 7 40 14-6 6-20 9-40 9-22 0-30-4-40-9z"/><path class="ink" d="M46 38h9l9 20-14 4z"/><path class="paper" d="M106 51c8 1 13 4 17 7h-19z"/><path d="M76 48V36M106 47V36M62 36h28M92 36h28"/></g></svg>
+            <span>Flight control</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 160 120" aria-hidden="true"><path d="M48 32 112 88M112 32 48 88"/><circle cx="48" cy="32" r="18"/><circle class="ink" cx="48" cy="32" r="3"/><circle class="hot-fill" cx="112" cy="32" r="18"/><path class="light" d="M112 23v10M112 39v.5"/><circle cx="48" cy="88" r="18"/><circle class="ink" cx="48" cy="88" r="3"/><circle cx="112" cy="88" r="18"/><circle class="ink" cx="112" cy="88" r="3"/><rect class="ink" x="66" y="46" width="28" height="28" rx="8"/></svg>
+            <span>Fault diagnosis</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 160 120" aria-hidden="true"><path d="M16 22h22M50 22h22M27 22v10M61 22v10M27 32h34M36 40l-5 8M52 40l5 8"/><rect class="ink" x="33" y="26" width="22" height="14" rx="6"/><g transform="translate(120 27) scale(.8) rotate(28) translate(-118 -33)"><path class="hot-fill" d="M118 10c4 0 5 5 5 10l22 10v7l-22-3-2 15 8 5v5l-11-3-11 3v-5l8-5-2-15-22 3v-7l22-10c0-5 1-10 5-10z"/></g><path class="ink" d="M80 58c6 0 8 8 8 16l44 2v9l-44 3-4 16 10 4v5H66v-5l10-4-4-16-44-3v-9l44-2c0-8 2-16 8-16z"/><path d="M48 66v30M112 66v30"/><circle class="tile" cx="48" cy="64" r="9"/><circle class="tile" cx="48" cy="98" r="9"/><circle class="tile" cx="112" cy="64" r="9"/><circle class="tile" cx="112" cy="98" r="9"/></svg>
+            <span>Advanced air mobility</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 160 120" aria-hidden="true"><path class="thin" d="M18 36L46 48M18 36L46 72M18 60L46 48M18 60L46 72M18 84L46 48M18 84L46 72"/><circle class="ink" cx="18" cy="36" r="5"/><circle class="ink" cx="18" cy="60" r="5"/><circle class="ink" cx="18" cy="84" r="5"/><circle class="ink" cx="46" cy="48" r="5"/><circle class="ink" cx="46" cy="72" r="5"/><path class="ink" d="M70 62c2-12 18-16 34-12 18 4 32 11 44 18-18 1-40 2-58 1-12-1-20-3-20-7z"/><path class="hot" d="M66 44c14-14 34-14 50-8 14 5 22 10 34 12M66 84c24 4 56 3 84 0"/></svg>
+            <span>Physics-informed machine learning</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 160 120" aria-hidden="true"><path class="ink" d="M80 8 122 22v32c0 28-18 46-42 58-24-12-42-30-42-58V22z"/><g class="on-dark"><path d="M54 40h18M88 40h18M63 40v9M97 40v9M63 49h34M72 57l-5 9M88 57l5 9"/><rect x="69" y="43" width="22" height="14" rx="6"/></g><circle class="hot-fill" cx="116" cy="88" r="19"/><path class="light" d="m107 89 6 6 12-13"/></svg>
+            <span>Reliability</span>
+          </li>
         </ul>
       </div>
     </section>
 
-    <section class="section">
-      <div class="wrap stack">
-        <div class="section-head">
-          <h2>Papers</h2>
-          <a class="more" href="work.html#papers">All papers</a>
-        </div>
-        <!-- For a real paper, add its address: <a class="strong" href="https://doi.org/...">Title</a> -->
-        <ul class="rows papers">
-          <li><span class="row-side" data-todo>[YEAR]<br>[JOURNAL]</span><span class="row-main"><a class="strong" data-todo>[PAPER TITLE]</a></span></li>
-          <li><span class="row-side" data-todo>[YEAR]<br>[JOURNAL]</span><span class="row-main"><a class="strong" data-todo>[PAPER TITLE]</a></span></li>
-          <li><span class="row-side" data-todo>[YEAR]<br>[JOURNAL]</span><span class="row-main"><a class="strong" data-todo>[PAPER TITLE]</a></span></li>
+    <section class="section last" id="news">
+      <div class="wrap side-by-side">
+        <h2>News</h2>
+        <!-- To add news, copy one <li>...</li> block below, paste it at the top of the list and change the words -->
+        <ul class="rows full news">
+          <li>
+            <span class="years">Dec 2026</span>
+            <div class="news-words">
+              <h3>CNA documentary on Singapore’s homegrown aircraft</h3>
+              <p class="link-row"><a class="strong" href="https://www.youtube.com/watch?v=_wZHklMQ4-s">Watch on YouTube</a></p>
+            </div>
+          </li>
+          <li>
+            <span class="years">Dec 2026</span>
+            <div class="news-words">
+              <h3>My role as an eVTOL Flight Control Engineer</h3>
+              <p class="link-row"><a class="strong" href="https://www.linkedin.com/feed/update/urn:li:activity:7534677677618798592/">Read my post</a></p>
+            </div>
+            <figure class="news-photo"><img src="images/evtol-germany.jpg" alt="Thanaraj standing in front of the white NTU eVTOL aircraft on an airfield" width="891" height="594" loading="lazy"><figcaption class="note">Photo: NTU</figcaption></figure>
+          </li>
+          <li>
+            <span class="years">Oct 2026</span>
+            <div class="news-words">
+              <h3><a href="https://doi.org/10.1109/smc63593.2026.11788249">PINN-based Kolmogorov-Arnold networks for actuator fault diagnosis in aerial robots</a></h3>
+              <p class="note">Conference paper, IEEE SMC 2026</p>
+            </div>
+          </li>
+          <li>
+            <span class="years">Aug 2026</span>
+            <div class="news-words">
+              <h3>NTU eVTOL takes flight in Germany</h3>
+              <p>News broke of the flight tests of the first eVTOL aircraft designed and built in Singapore.</p>
+              <p class="link-row"><a class="strong" href="https://www.youtube.com/watch?v=LPijOL4vmhA">Watch NTU’s video</a><a class="strong" href="https://www.youtube.com/watch?v=Zi3ZfgPJ-Bk">The Straits Times video</a></p>
+            </div>
+          </li>
+          <li>
+            <span class="years">Jul 2026</span>
+            <div class="news-words">
+              <h3>That’s a wrap: IEEE International Conference on Human-Machine Systems 2026</h3>
+              <p class="link-row"><a class="strong" href="https://www.linkedin.com/feed/update/urn:li:activity:7497947842666246145/">Read my post</a></p>
+            </div>
+            <figure class="news-photo"><img src="images/ichms-2026.jpg" alt="Group photo of the ICHMS 2026 participants in a lecture theatre at NTU" width="750" height="500" loading="lazy"></figure>
+          </li>
+          <li>
+            <span class="years">Jul 2026</span>
+            <div class="news-words">
+              <h3><a href="https://doi.org/10.1109/ichms69701.2026.11602349">Learning-based crash area prediction for hexarotors using Kolmogorov-Arnold networks</a></h3>
+              <p class="note">Conference paper, IEEE ICHMS 2026</p>
+            </div>
+          </li>
+          <li>
+            <span class="years">Feb 2026</span>
+            <div class="news-words">
+              <h3>NTU eVTOL shown at the Singapore Airshow</h3>
+              <p>We showed the aircraft, with its 8 m wingspan, to the public for the first time.</p>
+              <p class="link-row"><a class="strong" href="https://www.youtube.com/watch?v=9227LYn3OUE">Watch NTU’s video</a><a class="strong" href="https://www.ntu.edu.sg/news/detail/first-homegrown-electric-vertical-take-off-and-landing-aircraft-prototype-debuts-at-singapore-airshow-2026">NTU’s news story</a><a class="strong" href="https://www.linkedin.com/feed/update/urn:li:activity:7426858765263704066/">Read my post</a></p>
+            </div>
+            <!-- photo to come: images/airshow-2026.jpg -->
+          </li>
+          <li>
+            <span class="years">Jan 2026</span>
+            <div class="news-words">
+              <h3>Germany flight test winter campaign</h3>
+              <p class="link-row"><a class="strong" href="https://www.linkedin.com/feed/update/urn:li:activity:7427569036462338048/">Read my post</a></p>
+            </div>
+            <figure class="news-photo"><img src="images/winter-campaign.jpg" alt="The white NTU eVTOL aircraft flying over an airfield in Germany, with snow on the ground" width="915" height="610" loading="lazy"></figure>
+          </li>
+          <li>
+            <span class="years">Oct 2025</span>
+            <div class="news-words">
+              <h3><a href="https://doi.org/10.1109/smc58881.2025.11342883">A physics-informed approach to intelligent actuator-fault diagnosis in multirotor UAVs</a></h3>
+              <p class="note">Conference paper, IEEE SMC 2025</p>
+            </div>
+          </li>
+          <li>
+            <span class="years">May 2025</span>
+            <div class="news-words">
+              <h3>Featured by NTU’s School of Mechanical and Aerospace Engineering</h3>
+              <p class="link-row"><a class="strong" href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7334039042029748225/">Read the LinkedIn feature</a></p>
+            </div>
+          </li>
+          <li>
+            <span class="years">May 2025</span>
+            <div class="news-words">
+              <h3>NTU clinches top two spots in Category E of DSO SAFMC 2025</h3>
+              <p class="note">Swarm category, Singapore Amazing Flying Machine Competition</p>
+              <p class="link-row"><a class="strong" href="https://www.linkedin.com/feed/update/urn:li:activity:7319026765933199374/">Read my post</a><a class="strong" href="https://www.dso.org.sg/media-article/pushing-boundaries-in-flight">DSO’s story</a></p>
+            </div>
+          </li>
+          <li>
+            <span class="years">Feb 2025</span>
+            <div class="news-words">
+              <h3><a href="https://doi.org/10.4050/sm_avtol_2025-5312">Enhancing yaw control authority and resilience for eVTOL aircraft through rotor canting configuration</a></h3>
+              <p class="note">Conference paper, VFS Autonomous VTOL Technical Meeting, TVF 2025</p>
+            </div>
+          </li>
         </ul>
-      </div>
-    </section>
-
-    <section class="section last">
-      <div class="wrap split">
-        <div class="picture video split-big" data-todo>[YOUR LATEST VIDEO]</div>
-        <div class="split-small">
-          <h2>Lessons, made easy</h2>
-          <p>Short videos on the things I find interesting, explained the way I would to a friend.</p>
-          <a class="button" href="learn.html">See all lessons</a>
-        </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
+  <footer class="site-footer" id="contact">
     <div class="wrap">
       <p class="footer-title">Questions? Write to me.</p>
-      <!-- When you have them, turn each one into a link, for example: <a href="https://github.com/yourname">GitHub</a> -->
       <p class="footer-links">
-        <span data-todo>[YOUR EMAIL]</span>
-        <span data-todo>[SCHOLAR]</span>
-        <span data-todo>[GITHUB]</span>
-        <span data-todo>[YOUTUBE]</span>
+        <a href="mailto:thanaraj.t001@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/thanaraj-t/">LinkedIn</a>
+        <a href="https://scholar.google.com/citations?user=AVt-fZIAAAAJ&amp;hl=en">Google Scholar</a>
+        <a href="https://orcid.org/0000-0002-7312-0658">ORCID</a>
+        <a href="https://www.webofscience.com/wos/author/record/JXL-6024-2024">Web of Science</a>
+        <a href="https://github.com/thanarajt001">GitHub</a>
       </p>
     </div>
   </footer>
